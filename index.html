@@ -8,187 +8,173 @@
 <meta name="bingbot" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <title>Grupo industrial de Legutio</title>
-<meta name="claude:search" content="Landing de una sola pantalla de un grupo industrial con siete negocios en franjas verticales con fotografía. Al abrir una franja aparece qué hace el negocio y hacia dónde va, en castellano e inglés. Similar a un acordeón vertical de marcas o un one-pager corporativo.">
+<meta name="claude:search" content="Landing de una sola pantalla de un grupo industrial con siete negocios en franjas verticales con fotografía a color. Al pasar el ratón la franja se abre y enseña el logo; al pulsar aparece qué hace el negocio y hacia dónde va, en castellano e inglés. Estética sobria de catálogo de diseño industrial.">
 <meta name="description" content="Siete negocios con la misma raíz industrial. Legutio, desde 1942.">
 <meta property="og:title" content="Grupo industrial de Legutio">
-<meta property="og:image" content="img/hero.webp">
-<meta name="theme-color" content="#2B3034">
+<meta property="og:image" content="img/intro.webp">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--plate:#181a1c;--deep:#202326;--steel:#9AA1A5;--white:#fff;--red:#E2231A;--ease:cubic-bezier(.7,0,.2,1);--intro:clamp(19rem,27vw,25rem)}
+:root{--ink:#2f2f2f;--mute:#8a8a8a;--line:#e6e4e0;--paper:#fff;--ease:cubic-bezier(.65,0,.2,1);--intro:clamp(20rem,30vw,28rem)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html,body{height:100%;overflow:hidden;background:var(--plate)}
-body{font-family:"Archivo",system-ui,sans-serif;font-variation-settings:"wdth" 100;color:var(--white);line-height:1.5;-webkit-font-smoothing:antialiased}
+html,body{height:100%;overflow:hidden;background:var(--paper)}
+body{font-family:"Jost","Futura","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+:focus-visible{outline:2px solid #000;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.stage{display:flex;height:100svh;gap:1px;background:var(--plate)}
+.stage{display:flex;height:100svh;gap:3px;background:var(--paper);padding:3px}
 
-/* Intro: la primera franja, la del grupo */
-.intro{position:relative;flex:0 0 var(--intro);overflow:hidden;background:var(--deep);transition:flex-basis .75s var(--ease)}
-.intro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%;filter:grayscale(1) brightness(.38)}
-.intro-in{position:relative;height:100%;display:flex;flex-direction:column;padding:clamp(1.4rem,3.4vh,2.4rem) clamp(1.3rem,2.2vw,2rem);transition:opacity .35s}
-.intro h1{font-variation-settings:"wdth" 100;font-weight:400;font-size:clamp(1.7rem,2.4vw,2.4rem);line-height:1.1;letter-spacing:-.015em;margin-top:auto}
-.intro .sub{color:#d3d7d9;margin-top:.9rem;font-size:1rem}
-.intro ul{list-style:none;margin-top:clamp(1.4rem,4vh,2.6rem);border-top:1px solid rgba(255,255,255,.22)}
-.intro li{padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:.95rem;color:#e7eaeb}
-.intro li b{font-weight:500;color:var(--white)}
-.intro .hint{margin-top:clamp(1rem,3vh,1.8rem);font-size:.85rem;color:var(--steel)}
-.lang{display:inline-flex;align-self:flex-start;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
-.lang button{font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:999px;color:#c8cdd0}
-.lang button[aria-pressed="true"]{background:var(--white);color:var(--plate)}
-.intro-back{position:absolute;inset:0;width:100%;opacity:0;pointer-events:none;transition:opacity .3s}
-.intro-back span{position:absolute;left:.9rem;bottom:1.2rem;writing-mode:vertical-rl;transform:rotate(180deg);font-weight:400;font-size:clamp(1.1rem,1.5vw,1.5rem);line-height:1;color:var(--steel);white-space:nowrap}
-.has-open .intro{flex-basis:clamp(3.4rem,5vw,4.6rem)}
+/* Intro */
+.intro{position:relative;flex:0 0 var(--intro);overflow:hidden;color:#fff;transition:flex-basis .8s var(--ease)}
+.intro>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 60%}
+.intro::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,.15) 50%,rgba(0,0,0,.72))}
+.intro-in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;padding:clamp(1.3rem,3vh,2rem) clamp(1.3rem,2.2vw,2rem);transition:opacity .35s}
+.intro h1{font-weight:400;font-size:clamp(2rem,3vw,3.1rem);line-height:1.05;letter-spacing:-.01em;margin-top:auto;max-width:12ch}
+.intro .sub{margin-top:.8rem;font-size:1.05rem;font-weight:300}
+.intro ul{list-style:none;margin-top:clamp(1.2rem,3.5vh,2.2rem);font-weight:300;font-size:.98rem}
+.intro li{padding:.45rem 0;border-top:1px solid rgba(255,255,255,.35)}
+.intro li b{font-weight:500}
+.lang{display:inline-flex;align-self:flex-start;gap:.2rem;background:rgba(0,0,0,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:999px;padding:3px}
+.lang button{font-size:.85rem;padding:.25rem .8rem;border-radius:999px;color:#fff}
+.lang button[aria-pressed="true"]{background:#fff;color:#000}
+.intro-back{position:absolute;inset:0;width:100%;z-index:2;opacity:0;pointer-events:none;transition:opacity .3s;color:#fff}
+.intro-back span{position:absolute;left:1rem;bottom:1.3rem;writing-mode:vertical-rl;transform:rotate(180deg);font-size:1.15rem;white-space:nowrap}
+.has-open .intro{flex-basis:clamp(3.2rem,4.4vw,4.2rem)}
 .has-open .intro-in{opacity:0;pointer-events:none}
 .has-open .intro-back{opacity:1;pointer-events:auto}
 
 /* Franjas */
-.rack{flex:1;display:flex;gap:1px}
-.v{position:relative;flex:1 1 0;overflow:hidden;background:var(--deep);transition:flex-grow .75s var(--ease)}
-.v.open{flex-grow:7}
-.has-open .v:not(.open){flex-grow:.55}
-.rack.has-open .v{flex-grow:.55}.rack.has-open .v.open{flex-grow:7}
-.v-trigger{position:absolute;inset:0;width:100%;text-align:left}
-.v-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos);filter:grayscale(1) brightness(.55) contrast(1.05);transform:scale(1.03);transition:filter .6s ease,transform 1.2s var(--ease)}
-.v-trigger:hover .v-img,.v-trigger:focus-visible .v-img{filter:grayscale(.4) brightness(.72);transform:scale(1.05)}
-.v.open .v-img{filter:grayscale(.15) brightness(.85);transform:scale(1);object-position:var(--pos-open)}
-.v-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,26,28,.45),rgba(24,26,28,0) 25%,rgba(24,26,28,0) 60%,rgba(24,26,28,.7));transition:opacity .5s}
-.v.open .v-shade{opacity:0}
-.v-cat{position:absolute;top:1.3rem;left:.9rem;right:.8rem;font-size:.78rem;color:var(--steel);transition:opacity .3s}
-.v-name{position:absolute;left:.9rem;bottom:1.2rem;writing-mode:vertical-rl;transform:rotate(180deg);font-variation-settings:"wdth" 100;font-weight:400;font-size:clamp(1.3rem,1.9vw,1.9rem);letter-spacing:.01em;line-height:1;white-space:nowrap;transition:opacity .35s,font-size .5s}
-.v.open .v-name,.v.open .v-cat,.has-open .v:not(.open) .v-cat{opacity:0}
-.has-open .v:not(.open) .v-name{font-size:clamp(1.1rem,1.5vw,1.5rem)}
-
-.v-panel{position:absolute;inset:0 auto 0 0;width:min(34rem,60%);z-index:4;background:linear-gradient(90deg,rgba(24,26,28,.9),rgba(24,26,28,.82) 72%,rgba(24,26,28,0));padding:clamp(1.5rem,3.6vh,2.6rem) clamp(3rem,6vw,5rem) 1.4rem clamp(1.4rem,2.6vw,2.6rem);display:flex;flex-direction:column;visibility:hidden;opacity:0;transform:translateX(-1.5rem);transition:opacity .4s,transform .6s var(--ease),visibility 0s linear .6s}
-.v.open .v-panel{visibility:visible;opacity:1;transform:none;transition:opacity .5s ease .35s,transform .7s var(--ease) .3s,visibility 0s}
-.p-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:auto;padding-bottom:1.5rem}
-.p-logo{height:clamp(26px,4.2vh,38px);width:auto;max-width:13rem;object-fit:contain;object-position:left}
-.p-logo.mono{filter:brightness(0) invert(1)}
-.p-close{font-size:.85rem;color:var(--steel);display:inline-flex;gap:.4rem;align-items:center;white-space:nowrap}
-.p-close:hover{color:var(--white)}
-.p-close span{font-size:1.25rem;line-height:1}
-.p-tag{font-weight:400;font-size:clamp(1.4rem,2.1vw,2rem);line-height:1.15;letter-spacing:-.015em;max-width:18ch;margin-bottom:clamp(1.2rem,3vh,2rem)}
-.p-block{margin-bottom:1.1rem;max-width:46ch}
-.p-block h3{font-size:.82rem;font-weight:500;color:var(--steel);margin-bottom:.2rem}
-.p-block p{font-size:clamp(.95rem,1.1vw,1.05rem);line-height:1.5;color:rgba(255,255,255,.92)}
-.p-salto{display:flex;align-items:center;gap:1rem;border-top:1px solid rgba(255,255,255,.18);padding-top:.9rem;margin-top:.3rem;max-width:46ch}
-.p-salto img{height:22px;width:auto;flex:none}
-.p-salto p{font-size:.85rem;line-height:1.35;color:rgba(255,255,255,.8)}
-.p-foot{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem 1.4rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12)}
-.p-foot a{font-size:.9rem;font-weight:400;text-underline-offset:.25em;text-decoration-color:rgba(255,255,255,.4)}
-.p-nav{display:flex;gap:.4rem}
-.p-nav button{font-size:.85rem;padding:.45rem .85rem;border:1px solid rgba(255,255,255,.25);border-radius:999px}
-.p-nav button:hover{background:rgba(255,255,255,.1)}
-.p-mid{margin-top:auto}
-
-
-/* Hover: la franja se abre un poco y enseña logo y frase; clic abre la ficha */
-.v-peek{position:absolute;left:3.4rem;right:1.2rem;bottom:1.3rem;opacity:0;transform:translateY(.6rem);transition:opacity .35s,transform .5s var(--ease);pointer-events:none}
-.v-peek img{height:22px;width:auto;max-width:9rem;object-fit:contain;object-position:left;margin-bottom:.7rem}
-.v-peek img.mono{filter:brightness(0) invert(1)}
-.v-peek p{font-size:.95rem;line-height:1.35;max-width:22ch;color:#e9ecee}
-.v-peek em{display:block;font-style:normal;font-size:.78rem;color:var(--steel);margin-top:.6rem}
+.rack{flex:1;display:flex;gap:3px}
+.v{position:relative;flex:1 1 0;overflow:hidden;background:#ddd;transition:flex-grow .8s var(--ease)}
+.v-trigger{position:absolute;inset:0;width:100%;text-align:left;color:#fff}
+.v-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos);transform:scale(1.02);transition:transform 1.4s var(--ease),object-position .8s var(--ease)}
+.v-trigger::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0) 25%,rgba(0,0,0,0) 55%,rgba(0,0,0,.6));transition:opacity .5s}
+.v-cat{position:absolute;z-index:1;top:1.1rem;left:1rem;right:.8rem;font-size:.82rem;font-weight:300;transition:opacity .3s}
+.v-name{position:absolute;z-index:1;left:.85rem;bottom:1.2rem;writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(1.25rem,1.7vw,1.75rem);line-height:1;white-space:nowrap;transition:opacity .3s}
+.v-peek{position:absolute;z-index:1;left:3.4rem;right:1.2rem;bottom:1.3rem;opacity:0;transform:translateY(.6rem);transition:opacity .35s,transform .5s var(--ease);pointer-events:none}
+.v-peek img{height:22px;width:auto;max-width:9rem;object-fit:contain;object-position:left;margin-bottom:.7rem;filter:brightness(0) invert(1)}
+.v-peek p{font-size:1.02rem;font-weight:300;line-height:1.35;max-width:22ch}
+.v-peek em{display:inline-block;font-style:normal;font-size:.82rem;margin-top:.8rem;padding:.3rem .9rem;border-radius:999px;background:#fff;color:#000}
 @media (hover:hover) and (min-width:761px){
-  .rack:not(.has-open) .v:hover{flex-grow:2.6}
+  .rack:not(.has-open) .v:hover{flex-grow:2.7}
+  .rack:not(.has-open) .v:hover .v-img{transform:scale(1.06)}
   .rack:not(.has-open) .v:hover .v-peek{opacity:1;transform:none;transition-delay:.25s}
 }
+.rack.has-open .v{flex-grow:.5}
+.rack.has-open .v.open{flex-grow:8}
+.rack.has-open .v:not(.open) .v-cat{opacity:0}
+.v.open .v-name,.v.open .v-cat,.v.open .v-peek{opacity:0}
+.v.open .v-img{transform:scale(1);object-position:var(--pos-open)}
+.v.open .v-trigger::after{opacity:0}
+.v.open .v-trigger{pointer-events:none}
 
-/* Entrada: una sola secuencia */
+/* Ficha (escritorio): banda blanca bajo la foto */
+.v-panel{position:absolute;left:0;right:0;bottom:0;z-index:4;background:var(--paper);padding:clamp(1.3rem,3vh,2.1rem) clamp(1.4rem,2.6vw,2.6rem) clamp(1.1rem,2.4vh,1.6rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:1rem 2.4rem;visibility:hidden;opacity:0;transform:translateY(100%);transition:transform .7s var(--ease),opacity .3s,visibility 0s linear .7s}
+.v.open .v-panel{visibility:visible;opacity:1;transform:none;transition:transform .8s var(--ease) .25s,opacity .4s ease .25s,visibility 0s}
+.p-logo{height:30px;width:auto;max-width:11rem;object-fit:contain;object-position:left;margin-bottom:1rem}
+.p-logo.dk{filter:brightness(0)}
+.p-tag{font-size:clamp(1.25rem,1.7vw,1.7rem);font-weight:400;line-height:1.18;letter-spacing:-.005em}
+.p-block h3{font-size:.82rem;font-weight:400;color:var(--mute);margin-bottom:.3rem}
+.p-block p{font-size:clamp(.95rem,1vw,1.02rem);font-weight:300;line-height:1.5}
+.p-salto{display:flex;align-items:center;gap:.9rem;margin-top:1rem}
+.p-salto img{height:20px;width:auto;flex:none}
+.p-salto p{font-size:.82rem;line-height:1.35;color:var(--mute);font-weight:300}
+.p-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1rem;border-top:1px solid var(--line);padding-top:.9rem;margin-top:.3rem}
+.p-foot a{font-size:.92rem;text-decoration:none;border-bottom:1px solid currentColor}
+.btns{display:flex;gap:.4rem}
+.btns button{font-size:.88rem;padding:.42rem 1.05rem;border-radius:999px;border:1px solid #cfccc6}
+.btns button:hover{border-color:#000}
+.btns .dark{background:#000;color:#fff;border-color:#000}
+
+/* Entrada */
 .js .v,.js .intro{clip-path:inset(100% 0 0 0)}
-.ready .v,.ready .intro{clip-path:inset(0);transition:clip-path 1s var(--ease) calc(var(--i)*80ms),flex-grow .75s var(--ease),flex-basis .75s var(--ease)}
+.ready .v,.ready .intro{clip-path:inset(0);transition:clip-path 1.1s var(--ease) calc(var(--i)*80ms),flex-grow .8s var(--ease),flex-basis .8s var(--ease)}
 
-/* Móvil: misma idea vertical; la ficha abierta ocupa la pantalla */
+/* Hoja móvil, fuera de las franjas */
+.sheet{position:fixed;inset:0;z-index:50;background:var(--paper);overflow-y:auto;transform:translateY(100%);visibility:hidden;transition:transform .55s var(--ease),visibility 0s linear .55s}
+.sheet.on{transform:none;visibility:visible;transition:transform .55s var(--ease)}
+.sheet .s-img{height:46svh;width:100%;object-fit:cover}
+.sheet .s-body{padding:1.4rem 1.3rem 1.6rem;display:grid;gap:1.1rem}
+.sheet .p-foot{grid-column:auto}
+.sheet .s-close{position:fixed;top:.9rem;right:.9rem;z-index:2;font-size:.9rem;padding:.4rem 1rem;border-radius:999px;background:#fff;color:#000}
+
 @media (max-width:760px){
-  .stage{flex-direction:column;gap:2px}
-  .intro{flex:0 0 auto}
-  .intro-in{padding:1.1rem 1.1rem 1rem}
-  .intro .top{display:flex;justify-content:space-between;align-items:center}
-  .intro h1{font-size:1.45rem;margin-top:.9rem}
-  .intro .sub{margin-top:.35rem;font-size:.9rem}
-  .intro ul,.intro .hint{display:none}
-  .has-open .intro-in{opacity:1;pointer-events:auto}
+  .stage{flex-direction:column}
+  .intro{flex:0 0 34svh}
+  .intro h1{font-size:1.7rem;max-width:16ch}
+  .intro .sub{font-size:.95rem;margin-top:.3rem}
+  .intro ul{display:none}
   .intro-back{display:none}
+  .has-open .intro{flex-basis:34svh}.has-open .intro-in{opacity:1}
   .rack{flex:1}
-  .has-open .v:not(.open){flex-grow:1}
-  .v.open{flex-grow:1}
-  .v-cat{display:none}
-  .v-name{font-size:1.15rem;left:50%;transform:translateX(-50%) rotate(180deg)}
-  .has-open .v:not(.open) .v-name{font-size:1.15rem}
+  .v-cat,.v-peek,.v-panel{display:none}
+  .v-name{left:50%;transform:translateX(-50%) rotate(180deg);font-size:1.05rem;bottom:1rem}
+  .rack.has-open .v,.rack.has-open .v.open{flex-grow:1}
   .v.open .v-name{opacity:1}
-  .v-panel{position:fixed;inset:0;width:auto;z-index:20;transform:translateY(1.5rem);background:var(--plate);padding:0;overflow-y:auto}
-  .v-panel .p-hero{display:block;height:38svh;background-size:cover;background-position:var(--pos-open)}
-  .v-panel .p-body{padding:1.2rem 1.2rem 1.4rem;display:flex;flex-direction:column;flex:1}
-  .p-head{margin-bottom:0}
-  .p-mid{margin-top:0}
 }
-.p-hero{display:none}
-@media (min-width:761px){.p-body{display:contents}}
 </style>
 </head>
 <body>
 <div class="stage" id="stage">
   <section class="intro" style="--i:0" aria-label="Grupo">
-    <img src="img/hero.webp" alt="">
+    <img src="img/intro.webp" alt="">
     <div class="intro-in">
-      <div class="top">
-        <div class="lang" role="group" aria-label="Idioma / Language">
-          <button type="button" data-lang="es" aria-pressed="true">ES</button>
-          <button type="button" data-lang="en" aria-pressed="false">EN</button>
-        </div>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
       <h1 data-t="title">Siete negocios con la misma raíz industrial</h1>
       <p class="sub" data-t="sub">Legutio, desde 1942.</p>
       <ul id="dirs"></ul>
-      <p class="hint" data-t="hint">Abre una franja para ver cada negocio.</p>
     </div>
     <button class="intro-back" type="button" id="back"><span data-t="group">Grupo</span></button>
   </section>
   <main class="rack" id="rack" aria-label="Negocios"></main>
 </div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-hidden="true"></div>
 
 <script>
 {
 document.documentElement.classList.add('js');
 
 const D = [
- {id:'joma',name:'Joma',c:'#E2231A',cl:'#FF6A61',img:'img/joma.webp',pos:'30% 50%',po:'20% 50%',logo:'logos/joma-white.svg',mono:false,url:'https://www.joma.es',host:'joma.es',
+ {id:'joma',name:'Joma',img:'img/joma.webp',pos:'30% 50%',po:'30% 40%',logo:'logos/joma-white.svg',plogo:'logos/joma-dark.png',dk:false,url:'https://www.joma.es',host:'joma.es',
   cat:{es:'Industria',en:'Industry'},
   tag:{es:'Buzones postales y seguridad para edificios.',en:'Postal mailboxes and building security.'},
   what:{es:'El origen del grupo, desde 1942. Buzones, armarios de llaves y cajas fuertes, de la chapa al acabado en Legutio.',en:'Where the group began, in 1942. Mailboxes, key cabinets and safes, from sheet metal to finish in Legutio.'},
   next:{es:'Resolver la entrada completa del edificio (correo, paquetería y acceso) y crecer en Europa con distribuidores.',en:'Solve the whole building entrance (mail, parcels and access) and grow in Europe through distributors.'}},
- {id:'urban',name:'Joma Urban',c:'#E8442E',cl:'#FF7A66',img:'img/urban.webp',pos:'42% 50%',po:'62% 50%',logo:'logos/urban.png',mono:true,url:'https://jomaurban.com',host:'jomaurban.com',
+ {id:'urban',name:'Joma Urban',img:'img/urban.webp',pos:'40% 50%',po:'50% 45%',logo:'logos/urban.png',plogo:'logos/urban.png',dk:false,url:'https://jomaurban.com',host:'jomaurban.com',
   cat:{es:'Industria',en:'Industry'},
   tag:{es:'Mobiliario urbano pensado para quedarse.',en:'Street furniture built to stay.'},
   what:{es:'Bancos, jardineras, aparcabicis y marquesinas con diseño propio, fabricados en Legutio para durar.',en:'Benches, planters, bike racks and shelters of our own design, made in Legutio to last.'},
   next:{es:'Competir por diseño y durabilidad, no por precio: más prescripción y más ciudades fuera de España.',en:'Compete on design and durability, not price: more specification and more cities outside Spain.'}},
- {id:'paint',name:'Joma Paint',c:'#F2C200',cl:'#F7D44A',img:'img/paint.webp',pos:'35% 50%',po:'60% 50%',logo:'logos/paint.png',mono:false,url:null,
+ {id:'paint',name:'Joma Paint',img:'img/paint.webp',pos:'35% 50%',po:'45% 40%',logo:'logos/paint.png',plogo:'logos/paint.png',dk:false,url:null,
   cat:{es:'Industria',en:'Industry'},
   tag:{es:'Pintura en polvo para metal.',en:'Powder coating for metal.'},
   what:{es:'Termolacado sobre acero, aluminio y galvanizado, con cabina de gran gálibo para piezas singulares. Nace en 2025.',en:'Powder coating on steel, aluminium and galvanised parts, with an oversized booth for one-off pieces. Set up in 2025.'},
   next:{es:'Convertir una capacidad interna en un servicio para otros fabricantes.',en:'Turn an in-house capability into a service for other manufacturers.'}},
- {id:'normo',name:'Normo',c:'#19B3B1',cl:'#4FD6D3',img:'img/normo.webp',pos:'40% 50%',po:'100% 50%',logo:'logos/normo.png',mono:true,url:'https://normo.es',host:'normo.es',salto:true,
+ {id:'normo',name:'Normo',img:'img/normo.webp',pos:'47% 50%',po:'47% 30%',logo:'logos/normo.png',plogo:'logos/normo.png',dk:false,url:'https://normo.es',host:'normo.es',salto:true,
   cat:{es:'Tecnología',en:'Technology'},
   tag:{es:'Smart lockers: el buzón, convertido en sistema.',en:'Smart lockers: the mailbox, turned into a system.'},
   what:{es:'Hardware y software propios para recibir paquetes y correo: Normo Lock, sin obra ni corriente, y Normo Display, con pantalla.',en:'Our own hardware and software to receive parcels and mail: Normo Lock, with no wiring or building work, and Normo Display, with a screen.'},
   next:{es:'Crecer país a país con el canal de SALTO, vender servicio recurrente y unir taquilla y acceso al edificio.',en:'Grow country by country through SALTO, sell recurring service and bring locker and building access together.'},
   salto:{es:'División de smart lockers de SALTO WECOSYSTEM, socio inversor desde 2025.',en:'The smart locker division of SALTO WECOSYSTEM, investor since 2025.'}},
- {id:'buzonia',name:'Buzonia',c:'#C8793C',cl:'#E39B62',img:'img/buzonia.webp',pos:'48% 50%',po:'72% 50%',logo:'logos/buzonia.png',mono:true,url:'https://buzonia.com',host:'buzonia.com',
+ {id:'buzonia',name:'Buzonia',img:'img/buzonia.webp',pos:'35% 50%',po:'50% 40%',logo:'logos/buzonia.png',plogo:'logos/buzonia.png',dk:true,url:'https://buzonia.com',host:'buzonia.com',
   cat:{es:'Canal',en:'Channel'},
   tag:{es:'El canal digital para comprar e instalar buzones.',en:'The online channel to buy and install mailboxes.'},
   what:{es:'Venta online e instalación de buzones y lockers en toda España, con casi veinte años de oficio.',en:'Online sales and installation of mailboxes and lockers across Spain, with nearly twenty years in the trade.'},
   next:{es:'Ser la referencia digital del sector y llevar el modelo a otros mercados.',en:'Become the sector’s go-to online channel and take the model to other markets.'}},
- {id:'eki',name:'Eki Labs',c:'#F6A21E',cl:'#FFC163',img:'img/eki.webp',pos:'30% 50%',po:'72% 50%',logo:'logos/eki.svg',mono:false,url:'https://ekilabs.com',host:'ekilabs.com',
+ {id:'eki',name:'Eki Labs',img:'img/eki.webp',pos:'70% 50%',po:'60% 30%',logo:'logos/eki.svg',plogo:'logos/eki-dark.png',dk:false,url:'https://ekilabs.com',host:'ekilabs.com',
   cat:{es:'Energía',en:'Energy'},
   tag:{es:'Energía solar y agricultura en el mismo campo.',en:'Solar power and farming on the same field.'},
   what:{es:'Paneles solares verticales y bifaciales: el campo se sigue cultivando y además produce energía. Con el respaldo de Harvard y MIT.',en:'Vertical, bifacial solar panels: the field keeps being farmed and also produces energy. Backed by Harvard and MIT.'},
   next:{es:'Pasar del piloto a plantas comerciales financiadas como proyecto.',en:'Move from pilot to project-financed commercial plants.'}},
- {id:'igamo',name:'Igamo',c:'#E30613',cl:'#FF5A63',img:'img/igamo.webp',pos:'50% 50%',po:'75% 50%',logo:'logos/igamo.svg',mono:false,url:'https://www.igamo.es',host:'igamo.es',
+ {id:'igamo',name:'Igamo',img:'img/igamo.webp',pos:'50% 50%',po:'50% 40%',logo:'logos/igamo.svg',plogo:'logos/igamo-red.svg',dk:false,url:'https://www.igamo.es',host:'igamo.es',
   cat:{es:'Packaging',en:'Packaging'},
   tag:{es:'Packaging de cartón a medida.',en:'Custom cardboard packaging.'},
   what:{es:'Estuches de cartón offset, termoconformado y skin para alimentación, cosmética y farmacia, desde 1989.',en:'Offset-printed cartons, thermoforming and skin packs for food, cosmetics and pharma, since 1989.'},
@@ -196,93 +182,88 @@ const D = [
 ];
 
 const T = {
- es:{title:'Siete negocios con la misma raíz industrial',sub:'Legutio, desde 1942.',hint:'Abre una franja para ver cada negocio.',group:'Grupo',
-     what:'Qué hacemos',next:'Hacia dónde vamos',close:'Cerrar',prev:'Anterior',nextBtn:'Siguiente',visit:'Visitar',more:'Ver más',
+ es:{title:'Siete negocios con la misma raíz industrial',sub:'Legutio, desde 1942.',group:'Grupo',more:'Ver más',
+     what:'Qué hacemos',next:'Hacia dónde vamos',close:'Cerrar',prev:'Anterior',nextBtn:'Siguiente',visit:'Visitar',
      dirs:[['Del producto al sistema','hardware, software y servicio'],['De Legutio a Europa','con distribuidores y con SALTO'],['Un mismo frente comercial','cada cliente, varias marcas']]},
- en:{title:'Seven businesses, one industrial root',sub:'Legutio, since 1942.',hint:'Open a panel to see each business.',group:'Group',
-     what:'What we do',next:'Where we are heading',close:'Close',prev:'Previous',nextBtn:'Next',visit:'Visit',more:'See more',
+ en:{title:'Seven businesses, one industrial root',sub:'Legutio, since 1942.',group:'Group',more:'See more',
+     what:'What we do',next:'Where we are heading',close:'Close',prev:'Previous',nextBtn:'Next',visit:'Visit',
      dirs:[['From product to system','hardware, software and service'],['From Legutio to Europe','with distributors and SALTO'],['One sales front','each customer, several brands']]}
 };
 
-const stage = document.getElementById('stage'), rack = document.getElementById('rack');
-let lang = 'es', openId = null;
-try { const s = localStorage.getItem('lang'); if (s==='es'||s==='en') lang = s; } catch(e){}
-const q = new URLSearchParams(location.search).get('lang'); if (q==='es'||q==='en') lang = q;
-const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const stage=document.getElementById('stage'), rack=document.getElementById('rack'), sheet=document.getElementById('sheet');
+const mobile=()=>matchMedia('(max-width:760px)').matches;
+let lang='es', openId=null;
+try{const s=localStorage.getItem('lang'); if(s==='es'||s==='en') lang=s;}catch(e){}
+const q=new URLSearchParams(location.search).get('lang'); if(q==='es'||q==='en') lang=q;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function content(d){
+  const t=T[lang];
+  return {
+    head:`<div><img class="p-logo${d.dk?' dk':''}" src="${d.plogo}" alt="${esc(d.name)}"><p class="p-tag">${esc(d.tag[lang])}</p></div>`,
+    what:`<div class="p-block"><h3>${t.what}</h3><p>${esc(d.what[lang])}</p></div>`,
+    next:`<div class="p-block"><h3>${t.next}</h3><p>${esc(d.next[lang])}</p>${d.salto?`<div class="p-salto"><img src="logos/salto.svg" alt="SALTO WECOSYSTEM"><p>${esc(d.salto[lang])}</p></div>`:''}</div>`,
+    foot:`<div class="p-foot">${d.url?`<a href="${d.url}" target="_blank" rel="noopener noreferrer">${t.visit} ${d.host}</a>`:'<span></span>'}
+      <div class="btns"><button type="button" data-step="-1">${t.prev}</button><button type="button" data-step="1" class="dark">${t.nextBtn}</button></div></div>`
+  };
+}
 
 function build(){
-  const t = T[lang];
-  rack.innerHTML = D.map((d,i)=>`
-  <article class="v${openId===d.id?' open':''}" id="v-${d.id}" style="--c:${d.c};--cl:${d.cl};--pos:${d.pos};--pos-open:${d.po};--i:${i+1}">
-    <button class="v-trigger" type="button" aria-expanded="${openId===d.id}" aria-controls="p-${d.id}" data-id="${d.id}">
+  const t=T[lang];
+  rack.innerHTML=D.map((d,i)=>{const c=content(d);return `
+  <article class="v${openId===d.id?' open':''}" id="v-${d.id}" style="--pos:${d.pos};--pos-open:${d.po};--i:${i+1}">
+    <button class="v-trigger" type="button" aria-expanded="${openId===d.id}" data-id="${d.id}">
       <img class="v-img" src="${d.img}" alt="" decoding="async">
-      <span class="v-shade"></span>
       <span class="v-cat">${esc(d.cat[lang])}</span>
       <span class="v-name">${esc(d.name)}</span>
-      <span class="v-peek"><img class="${d.mono?'mono':''}" src="${d.logo}" alt=""><p>${esc(d.tag[lang])}</p><em>${t.more}</em></span>
+      <span class="v-peek"><img src="${d.logo}" alt=""><p>${esc(d.tag[lang])}</p><em>${t.more}</em></span>
     </button>
-    <div class="v-panel" id="p-${d.id}" role="dialog" aria-label="${esc(d.name)}">
-      <span class="p-hero" style="background-image:url(${d.img})"></span>
-      <div class="p-body">
-        <div class="p-head">
-          <img class="p-logo${d.mono?' mono':''}" src="${d.logo}" alt="${esc(d.name)}">
-          <button class="p-close" type="button" data-close>${t.close} <span aria-hidden="true">×</span></button>
-        </div>
-        <div class="p-mid">
-          <p class="p-tag">${esc(d.tag[lang])}</p>
-          <div class="p-block"><h3>${t.what}</h3><p>${esc(d.what[lang])}</p></div>
-          <div class="p-block"><h3>${t.next}</h3><p>${esc(d.next[lang])}</p></div>
-          ${d.salto?`<div class="p-salto"><img src="logos/salto-white.svg" alt="SALTO WECOSYSTEM"><p>${esc(d.salto[lang])}</p></div>`:''}
-        </div>
-        <div class="p-foot" style="margin-top:1.6rem">
-          ${d.url?`<a href="${d.url}" target="_blank" rel="noopener noreferrer">${t.visit} ${d.host}</a>`:'<span></span>'}
-          <div class="p-nav"><button type="button" data-step="-1">${t.prev}</button><button type="button" data-step="1">${t.nextBtn}</button></div>
-        </div>
-      </div>
-    </div>
-  </article>`).join('');
-  document.querySelectorAll('[data-t]').forEach(el=>{ if (t[el.dataset.t]) el.textContent = t[el.dataset.t]; });
-  document.getElementById('dirs').innerHTML = t.dirs.map(([a,b])=>`<li><b>${a}</b>, ${b}</li>`).join('');
-  document.documentElement.lang = lang;
-  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===lang));
-  stage.classList.toggle('has-open', !!openId); rack.classList.toggle('has-open', !!openId);
+    <div class="v-panel" role="region" aria-label="${esc(d.name)}">${c.head}${c.what}${c.next}${c.foot}</div>
+  </article>`}).join('');
+  document.querySelectorAll('[data-t]').forEach(el=>{if(t[el.dataset.t]) el.textContent=t[el.dataset.t];});
+  document.getElementById('dirs').innerHTML=t.dirs.map(([a,b])=>`<li><b>${a}</b>, ${b}</li>`).join('');
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  sync();
 }
 
-function setOpen(id, focus){
-  openId = (openId===id) ? null : id;
-  stage.classList.toggle('has-open', !!openId); rack.classList.toggle('has-open', !!openId);
-  rack.querySelectorAll('.v').forEach(v=>{
-    const on = v.id==='v-'+openId;
-    v.classList.toggle('open', on);
-    v.querySelector('.v-trigger').setAttribute('aria-expanded', on);
-  });
-  try { history.replaceState(null,'', openId ? '#'+openId : location.pathname+location.search); } catch(e){}
-  if (openId && focus) setTimeout(()=>document.querySelector('#v-'+openId+' .p-close')?.focus({preventScroll:true}), 450);
+function fillSheet(){
+  const d=D.find(x=>x.id===openId); if(!d) return;
+  const c=content(d);
+  sheet.innerHTML=`<button class="s-close" type="button" data-close>${T[lang].close} ×</button>
+    <img class="s-img" src="${d.img}" alt="" style="object-position:${d.po}">
+    <div class="s-body">${c.head}${c.what}${c.next}${c.foot}</div>`;
+  sheet.scrollTop=0;
 }
-function closeAll(){ const id=openId; if(!id) return; setOpen(id); document.querySelector('#v-'+id+' .v-trigger')?.focus({preventScroll:true}); }
-function step(dir){
-  const i = D.findIndex(d=>d.id===openId);
-  const n = D[(i+dir+D.length)%D.length].id;
-  openId = null; setOpen(n, true);
+function sync(){
+  stage.classList.toggle('has-open',!!openId); rack.classList.toggle('has-open',!!openId);
+  rack.querySelectorAll('.v').forEach(v=>{const on=v.id==='v-'+openId; v.classList.toggle('open',on); v.querySelector('.v-trigger').setAttribute('aria-expanded',on);});
+  const sm=!!openId && mobile();
+  if(sm) fillSheet();
+  sheet.classList.toggle('on',sm); sheet.setAttribute('aria-hidden',!sm);
 }
+function setOpen(id){
+  openId=id;
+  sync();
+  try{history.replaceState(null,'',openId?'#'+openId:location.pathname+location.search);}catch(e){}
+}
+function step(dir){const i=D.findIndex(d=>d.id===openId); setOpen(D[(i+dir+D.length)%D.length].id);}
 
-rack.addEventListener('click', e=>{
-  const trg = e.target.closest('.v-trigger'); if (trg) return setOpen(trg.dataset.id, true);
-  if (e.target.closest('[data-close]')) return closeAll();
-  const s = e.target.closest('[data-step]'); if (s) step(+s.dataset.step);
+document.addEventListener('click',e=>{
+  const trg=e.target.closest('.v-trigger'); if(trg) return setOpen(trg.dataset.id);
+  if(e.target.closest('[data-close]')||e.target.closest('#back')) return setOpen(null);
+  const s=e.target.closest('[data-step]'); if(s) step(+s.dataset.step);
 });
-document.getElementById('back').addEventListener('click', closeAll);
-document.addEventListener('keydown', e=>{
-  if (!openId) return;
-  if (e.key==='Escape') closeAll();
-  if (e.key==='ArrowRight') step(1);
-  if (e.key==='ArrowLeft') step(-1);
+document.addEventListener('keydown',e=>{
+  if(!openId) return;
+  if(e.key==='Escape') setOpen(null);
+  if(e.key==='ArrowRight') step(1);
+  if(e.key==='ArrowLeft') step(-1);
 });
-document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{
-  lang = b.dataset.lang; try{localStorage.setItem('lang',lang)}catch(e){} build();
-}));
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('lang',lang)}catch(e){} build();}));
+addEventListener('resize',sync);
 
-const h = location.hash.slice(1); if (D.some(d=>d.id===h)) openId = h;
+const h=location.hash.slice(1); if(D.some(d=>d.id===h)) openId=h;
 build();
 requestAnimationFrame(()=>requestAnimationFrame(()=>stage.classList.add('ready')));
 }
