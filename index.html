@@ -7,10 +7,10 @@
 <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="bingbot" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Grupo industrial de Legutio</title>
+<title>Grupo industrial</title>
 <meta name="claude:search" content="Landing de una sola pantalla de un grupo industrial con siete negocios en franjas verticales con fotografía a color. Al pasar el ratón la franja se abre y enseña el logo; al pulsar aparece qué hace el negocio y hacia dónde va, en castellano e inglés. Estética sobria de catálogo de diseño industrial.">
-<meta name="description" content="Siete negocios con la misma raíz industrial. Legutio, desde 1942.">
-<meta property="og:title" content="Grupo industrial de Legutio">
+<meta name="description" content="Siete negocios con la misma raíz industrial. Desde 1942.">
+<meta property="og:title" content="Grupo industrial">
 <meta property="og:image" content="img/intro.webp">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,9 @@ a{color:inherit}
 
 /* Intro */
 .intro{position:relative;flex:0 0 var(--intro);overflow:hidden;color:#fff;transition:flex-basis .8s var(--ease)}
-.intro>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 60%}
+.intro>img,.intro>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 60%}
+.intro>img{animation:drift 18s ease-in-out infinite alternate;transform-origin:78% 60%}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.14) translateX(-2%)}}
 .intro::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,.15) 50%,rgba(0,0,0,.72))}
 .intro-in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;padding:clamp(1.3rem,3vh,2rem) clamp(1.3rem,2.2vw,2rem);transition:opacity .35s}
 .intro h1{font-weight:400;font-size:clamp(2rem,3vw,3.1rem);line-height:1.05;letter-spacing:-.01em;margin-top:auto;max-width:12ch}
@@ -122,14 +124,15 @@ a{color:inherit}
 <body>
 <div class="stage" id="stage">
   <section class="intro" style="--i:0" aria-label="Grupo">
-    <img src="img/intro.webp" alt="">
+    <img src="img/intro.webp" alt="" id="introImg">
+    <video id="introVid" muted loop playsinline autoplay preload="none" poster="img/intro.webp" hidden></video>
     <div class="intro-in">
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" data-lang="es" aria-pressed="true">ES</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
       <h1 data-t="title">Siete negocios con la misma raíz industrial</h1>
-      <p class="sub" data-t="sub">Legutio, desde 1942.</p>
+      <p class="sub" data-t="sub">Desde 1942. Fábrica en Vitoria; oficinas en Donostia, Madrid y Málaga.</p>
       <ul id="dirs"></ul>
     </div>
     <button class="intro-back" type="button" id="back"><span data-t="group">Grupo</span></button>
@@ -146,12 +149,12 @@ const D = [
  {id:'joma',name:'Joma',img:'img/joma.webp',pos:'30% 50%',po:'30% 40%',logo:'logos/joma-white.svg',plogo:'logos/joma-dark.png',dk:false,url:'https://www.joma.es',host:'joma.es',
   cat:{es:'Industria',en:'Industry'},
   tag:{es:'Buzones postales y seguridad para edificios.',en:'Postal mailboxes and building security.'},
-  what:{es:'El origen del grupo, desde 1942. Buzones, armarios de llaves y cajas fuertes, de la chapa al acabado en Legutio.',en:'Where the group began, in 1942. Mailboxes, key cabinets and safes, from sheet metal to finish in Legutio.'},
+  what:{es:'El origen del grupo, desde 1942. Buzones, armarios de llaves y cajas fuertes, de la chapa al acabado en nuestra fábrica de Vitoria.',en:'Where the group began, in 1942. Mailboxes, key cabinets and safes, from sheet metal to finish at our factory in Vitoria.'},
   next:{es:'Resolver la entrada completa del edificio (correo, paquetería y acceso) y crecer en Europa con distribuidores.',en:'Solve the whole building entrance (mail, parcels and access) and grow in Europe through distributors.'}},
  {id:'urban',name:'Joma Urban',img:'img/urban.webp',pos:'40% 50%',po:'50% 45%',logo:'logos/urban.png',plogo:'logos/urban.png',dk:false,url:'https://jomaurban.com',host:'jomaurban.com',
   cat:{es:'Industria',en:'Industry'},
   tag:{es:'Mobiliario urbano pensado para quedarse.',en:'Street furniture built to stay.'},
-  what:{es:'Bancos, jardineras, aparcabicis y marquesinas con diseño propio, fabricados en Legutio para durar.',en:'Benches, planters, bike racks and shelters of our own design, made in Legutio to last.'},
+  what:{es:'Bancos, jardineras, aparcabicis y marquesinas con diseño propio, fabricados en Vitoria para durar.',en:'Benches, planters, bike racks and shelters of our own design, made in Vitoria to last.'},
   next:{es:'Competir por diseño y durabilidad, no por precio: más prescripción y más ciudades fuera de España.',en:'Compete on design and durability, not price: more specification and more cities outside Spain.'}},
  {id:'paint',name:'Joma Paint',img:'img/paint.webp',pos:'35% 50%',po:'45% 40%',logo:'logos/paint.png',plogo:'logos/paint.png',dk:false,url:null,
   cat:{es:'Industria',en:'Industry'},
@@ -174,7 +177,7 @@ const D = [
   tag:{es:'Energía solar y agricultura en el mismo campo.',en:'Solar power and farming on the same field.'},
   what:{es:'Paneles solares verticales y bifaciales: el campo se sigue cultivando y además produce energía. Con el respaldo de Harvard y MIT.',en:'Vertical, bifacial solar panels: the field keeps being farmed and also produces energy. Backed by Harvard and MIT.'},
   next:{es:'Pasar del piloto a plantas comerciales financiadas como proyecto.',en:'Move from pilot to project-financed commercial plants.'}},
- {id:'igamo',name:'Igamo',img:'img/igamo.webp',pos:'50% 50%',po:'50% 40%',logo:'logos/igamo.svg',plogo:'logos/igamo-red.svg',dk:false,url:'https://www.igamo.es',host:'igamo.es',
+ {id:'igamo',name:'Igamo',img:'img/igamo.webp',pos:'50% 55%',po:'50% 55%',logo:'logos/igamo.svg',plogo:'logos/igamo-red.svg',dk:false,url:'https://www.igamo.es',host:'igamo.es',
   cat:{es:'Packaging',en:'Packaging'},
   tag:{es:'Packaging de cartón a medida.',en:'Custom cardboard packaging.'},
   what:{es:'Estuches de cartón offset, termoconformado y skin para alimentación, cosmética y farmacia, desde 1989.',en:'Offset-printed cartons, thermoforming and skin packs for food, cosmetics and pharma, since 1989.'},
@@ -182,12 +185,12 @@ const D = [
 ];
 
 const T = {
- es:{title:'Siete negocios con la misma raíz industrial',sub:'Legutio, desde 1942.',group:'Grupo',more:'Ver más',
+ es:{title:'Siete negocios con la misma raíz industrial',sub:'Desde 1942. Fábrica en Vitoria; oficinas en Donostia, Madrid y Málaga.',group:'Grupo',more:'Ver más',
      what:'Qué hacemos',next:'Hacia dónde vamos',close:'Cerrar',prev:'Anterior',nextBtn:'Siguiente',visit:'Visitar',
-     dirs:[['Del producto al sistema','hardware, software y servicio'],['De Legutio a Europa','con distribuidores y con SALTO'],['Un mismo frente comercial','cada cliente, varias marcas']]},
- en:{title:'Seven businesses, one industrial root',sub:'Legutio, since 1942.',group:'Group',more:'See more',
+     dirs:[['Del producto al sistema','hardware, software y servicio'],['De Vitoria a Europa','con distribuidores y con SALTO'],['Un mismo frente comercial','cada cliente, varias marcas']]},
+ en:{title:'Seven businesses, one industrial root',sub:'Since 1942. Factory in Vitoria; offices in San Sebastián, Madrid and Málaga.',group:'Group',more:'See more',
      what:'What we do',next:'Where we are heading',close:'Close',prev:'Previous',nextBtn:'Next',visit:'Visit',
-     dirs:[['From product to system','hardware, software and service'],['From Legutio to Europe','with distributors and SALTO'],['One sales front','each customer, several brands']]}
+     dirs:[['From product to system','hardware, software and service'],['From Vitoria to Europe','with distributors and SALTO'],['One sales front','each customer, several brands']]}
 };
 
 const stage=document.getElementById('stage'), rack=document.getElementById('rack'), sheet=document.getElementById('sheet');
@@ -266,6 +269,8 @@ addEventListener('resize',sync);
 const h=location.hash.slice(1); if(D.some(d=>d.id===h)) openId=h;
 build();
 requestAnimationFrame(()=>requestAnimationFrame(()=>stage.classList.add('ready')));
+// Si existe img/intro.mp4 se usa como vídeo en bucle; si no, queda la foto con movimiento lento
+fetch('img/intro.mp4',{method:'HEAD'}).then(r=>{ if(!r.ok) return; const v=document.getElementById('introVid'); v.src='img/intro.mp4'; v.hidden=false; v.play().catch(()=>{}); document.getElementById('introImg').hidden=true; }).catch(()=>{});
 }
 </script>
 </body>
