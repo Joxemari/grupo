@@ -9,7 +9,7 @@
 <meta name="referrer" content="no-referrer">
 <title>Grupo industrial</title>
 <meta name="claude:search" content="Landing de una sola pantalla de un grupo industrial con siete negocios en franjas verticales con fotografía a color. Al pasar el ratón la franja se abre y enseña el logo; al pulsar aparece qué hace el negocio y hacia dónde va, en castellano e inglés. Estética sobria de catálogo de diseño industrial.">
-<meta name="description" content="Siete negocios con la misma raíz industrial. Desde 1942.">
+<meta name="description" content="Grupo industrial. Desde 1942.">
 <meta property="og:title" content="Grupo industrial">
 <meta property="og:image" content="img/intro.webp">
 <meta name="theme-color" content="#ffffff">
@@ -31,16 +31,17 @@ a{color:inherit}
 
 /* Intro */
 .intro{position:relative;flex:0 0 var(--intro);overflow:hidden;color:#fff;transition:flex-basis .8s var(--ease)}
-.intro>img,.intro>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 50%}
+.intro>img,.intro>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 50%}
 .intro>img{animation:drift 18s ease-in-out infinite alternate;transform-origin:78% 60%}
 @keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.14) translateX(-2%)}}
 .intro::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,.15) 50%,rgba(0,0,0,.72))}
 .intro-in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;padding:clamp(1.3rem,3vh,2rem) clamp(1.3rem,2.2vw,2rem);transition:opacity .35s}
-.intro h1{font-weight:400;font-size:clamp(2rem,3vw,3.1rem);line-height:1.05;letter-spacing:-.01em;margin-top:auto;max-width:12ch}
+.intro h1{font-weight:400;font-size:clamp(2.4rem,3.8vw,3.8rem);line-height:1.05;letter-spacing:-.01em;margin-top:auto;max-width:12ch}
 .intro .sub{margin-top:.8rem;font-size:1.05rem;font-weight:300}
 .intro ul{list-style:none;margin-top:clamp(1.2rem,3.5vh,2.2rem);font-weight:300;font-size:.98rem}
 .intro li{padding:.45rem 0;border-top:1px solid rgba(255,255,255,.35)}
 .intro li b{font-weight:500}
+.intro .credit{margin-top:1rem;font-size:.72rem;font-weight:300;opacity:.7}
 .lang{display:inline-flex;align-self:flex-start;gap:.2rem;background:rgba(0,0,0,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:999px;padding:3px}
 .lang button{font-size:.85rem;padding:.25rem .8rem;border-radius:999px;color:#fff}
 .lang button[aria-pressed="true"]{background:#fff;color:#000}
@@ -131,9 +132,10 @@ a{color:inherit}
         <button type="button" data-lang="es" aria-pressed="true">ES</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <h1 data-t="title">Siete negocios con la misma raíz industrial</h1>
-      <p class="sub" data-t="sub">Desde 1942. Fábrica en Vitoria; oficinas en Donostia, Madrid y Málaga.</p>
+      <h1 data-t="title">Desde 1942</h1>
+      <p class="sub" data-t="sub">Nacimos en Arrasate. Hoy, fábrica en Vitoria y oficinas en Donostia, Madrid y Málaga.</p>
       <ul id="dirs"></ul>
+      <p class="credit" data-t="credit">Arrasate, años 40. Foto: Pascual Marín, Kutxa Fototeka</p>
     </div>
     <button class="intro-back" type="button" id="back"><span data-t="group">Grupo</span></button>
   </section>
@@ -185,10 +187,10 @@ const D = [
 ];
 
 const T = {
- es:{title:'Siete negocios con la misma raíz industrial',sub:'Desde 1942. Fábrica en Vitoria; oficinas en Donostia, Madrid y Málaga.',group:'Grupo',more:'Ver más',
+ es:{title:'Desde 1942',sub:'Nacimos en Arrasate. Hoy, fábrica en Vitoria y oficinas en Donostia, Madrid y Málaga.',group:'Grupo',more:'Ver más',credit:'Arrasate, años 40. Foto: Pascual Marín, Kutxa Fototeka',
      what:'Qué hacemos',next:'Hacia dónde vamos',close:'Cerrar',prev:'Anterior',nextBtn:'Siguiente',visit:'Visitar',
      dirs:[['Del producto al sistema','hardware, software y servicio'],['De Vitoria a Europa','con distribuidores y con SALTO'],['Un mismo frente comercial','cada cliente, varias marcas']]},
- en:{title:'Seven businesses, one industrial root',sub:'Since 1942. Factory in Vitoria; offices in San Sebastián, Madrid and Málaga.',group:'Group',more:'See more',
+ en:{title:'Since 1942',sub:'Born in Arrasate. Today, a factory in Vitoria and offices in San Sebastián, Madrid and Málaga.',group:'Group',more:'See more',credit:'Arrasate, 1940s. Photo: Pascual Marín, Kutxa Fototeka',
      what:'What we do',next:'Where we are heading',close:'Close',prev:'Previous',nextBtn:'Next',visit:'Visit',
      dirs:[['From product to system','hardware, software and service'],['From Vitoria to Europe','with distributors and SALTO'],['One sales front','each customer, several brands']]}
 };
